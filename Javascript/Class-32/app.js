@@ -200,3 +200,10 @@ console.log("my paragraph", paragraph);
 
 
 // toLowerCase(), toUpperCase(), slice(), replace(), indexOf(), lastIndexOf(), replaceAll(), charAt(), length
+
+let animals = ["dog", "cat" , "elephant"]
+
+for (let i = 10; i > 1; i--){
+    console.log(i);
+    
+}
