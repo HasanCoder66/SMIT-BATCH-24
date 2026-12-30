@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- <h1 ondblclick="console.log('double click howa...')" onclick="console.log('single click howa...')">Class - 39 </h1> -->
+
+    <h1
+      onmouseover="this.style.color = 'red'"
+      onmouseout="
+        this.style.backgroundColor = 'blue';
+        this.style.color = 'black';
+      "
+    >
+      Class - 39
+    </h1>
+
+    <button>active button</button>
+
+    <div style="display: flex; align-items: center; column-gap: 4px">
+      <p id="para">loram ipsum dolarr</p>
+      <span id="see" onclick="expand()" style="color: blue; cursor: pointer"
+        >see more..</span
+      >
+    </div>
+
+
+    <input type="text" onfocus="makeInputRed(this)">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <input onfocus="this.style.backgroundColor= 'red'" id="text-input" type="text" placeholder="text input" onblur="this.style.backgroundColor= ''"> -->
+
+    <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKHeI8vfMmPOMCR-82OKgP_ouWOuNoSubaCX7SDzeYg&s" alt="" width="400px" onmouseover="src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1f36AxSG6RzU4DQAr4ma4CE9UQK6pwAusK3K735Djyg&s=10'" onmouseout="src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKHeI8vfMmPOMCR-82OKgP_ouWOuNoSubaCX7SDzeYg&s'"> -->
+
+    <!-- <button onclick="showMessage()">button</button>
+    <input type="button" placeholder="button 2" value="button"> -->
+    <!-- 
+    <a href="JavaScript:void(0)" onclick="var greetingToUser = 'ali'; alert('hello ' + greetingToUser)">link</a> -->
+
+    <!-- <p onclick="greetingFunction('han saim kesy ho...')">greeting to saim</p>
+
+
+
+    <a onclick="console.log('paragraph prer click howa..')" href="JavaScript:void(0)" style="width: 300px; border: 2px solid black;">
+        <p >
+            hello paragraph
+        </p>
+    </a> -->
+
+    <script src="app.js"></script>
+    <script>
+      function greetingFunction(mess) {
+        console.log(mess);
+      }
+
+      function showMessage() {
+        console.log("button 1 pr click kerta hai..");
+      }
+
+      function expand() {
+        let p = document.getElementById("para");
+        console.log("parargaph innerText -->", p.innerText);
+        let span = document.getElementById("see");
+
+        let showParagraph =
+          "adfklajdflajsdfljasd;lfj; afjal;l lorem ipsum dolar";
+
+        // console.log(span.innerText);
+
+        if (span.innerText == "see more..") {
+          p.innerText = showParagraph;
+          span.innerText = "see less";
+        } else {
+          p.innerText = showParagraph.slice(0, 15);
+          span.innerText = "see more..";
+        }
+      }
+
+
+    </script>
+  </body>
+</html>
